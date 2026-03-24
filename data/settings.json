@@ -1,0 +1,35 @@
+{
+  "llm_provider": "qwen",
+  "dashscope_api_key": "sk-sp-d487e679615543d98d2a264b46eb7578",
+  "qwen_api_key": "sk-1e6706778e194ae3b70140aa6d88e23b",
+  "openai_api_key": "",
+  "gemini_api_key": "AIzaSyBHcKrfbVn8aGNbASSLdyJkrfgByEvGm7w",
+  "siliconflow_api_key": "",
+  "deepseek_api_key": "",
+  "doubao_api_key": "",
+  "nano_banana_api_key": "",
+  "volcengine_api_key": "",
+  "model_name": "qwen3-omni-flash-realtime",
+  "chunk_size": 5000,
+  "min_score_threshold": 0.7,
+  "max_clips_per_collection": 5,
+  "providers": {
+    "qwen": {
+      "api_key": "sk-1e6706778e194ae3b70140aa6d88e23b",
+      "model_name": "qwen3-max-2026-01-23",
+      "enabled": true,
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1"
+    },
+    "openai": {
+      "api_key": "test-openai-key-456",
+      "model_name": "gpt-4-turbo",
+      "enabled": true
+    },
+    "gemini": {
+      "api_key": "AIzaSyBHcKrfbVn8aGNbASSLdyJkrfgByEvGm7w",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/models/",
+      "model_name": "gemini-3.1-pro",
+      "enabled": true
+    }
+  }
+}
